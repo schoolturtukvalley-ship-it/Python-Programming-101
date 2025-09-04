@@ -1,0 +1,1 @@
+# Write a program to get 2 numbers as an input and print its sum
